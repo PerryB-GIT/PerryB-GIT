@@ -64,7 +64,7 @@ Full-stack platform for AI consulting engagements:
 Building something with AI? I help businesses go from "AI curious" to "AI powered."
 
 [![Website](https://img.shields.io/badge/Website-support--forge.com-blue?style=flat-square)](https://support-forge.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/{YOUR_HANDLE})
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/perrybailes)
 
 ---
 
