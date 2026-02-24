@@ -98,4 +98,26 @@ VALUE PROPS TO REINFORCE
 
 ## Output 3: Flag Report
 
-Anyone who has not confirmed prereqs by 24 hours before session → draft a follow-up nudge email for Perry to send.
+24 hours before session, check participant list for anyone who has not replied confirming prereqs. For each unconfirmed participant, draft this email for Perry to review and send via Gmail MCP:
+
+Subject: Quick check before tomorrow's session — [Name]
+
+```
+Hi [Name],
+
+Just a quick note before our session tomorrow at [TIME].
+
+If you haven't had a chance to complete the pre-session steps, no worries — but please try to have the following ready:
+
+□ Git Bash (Windows) or Terminal (Mac/Chromebook) open
+□ GitHub account confirmed
+□ Anthropic account confirmed (claude.ai)
+□ VPN disconnected
+
+Takes about 5 minutes. Let me know if anything comes up.
+
+Perry Bailes
+Support Forge LLC
+978-219-9092
+perry@support-forge.com
+```
