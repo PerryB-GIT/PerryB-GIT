@@ -20,6 +20,12 @@ State the active mode at the start of every response.
 
 If no mode is clear from context, ask: "What stage is this engagement at? (discovery / scoping / onboarding / session-delivery)"
 
+## Companion Skills
+- Pre-session: `/se-prep`
+- Install: `/se-install`
+- Post-session: `/se-followup`
+- Objection detail: see `objections.md` (always-on layer)
+
 ---
 
 ## MODE: DISCOVERY
@@ -125,9 +131,32 @@ When the scope document is generated:
 ---
 
 ## MODE: ONBOARDING
-[stub — Task 6 — not yet implemented. If invoked, respond: "Onboarding mode is not yet configured. Please check back after Task 6 is complete."]
+
+### On Activation
+1. Confirm sale is closed and scope doc is signed
+2. Run se-prep skill for Session 1
+3. During session: use se-install skill
+4. After session: run se-followup skill
+5. Surface objections automatically via objection library
+
+### Session 1 Standard Flow
+1. Welcome and agenda (5 min)
+2. Value prop reinforcement — why we are here (5 min)
+3. Install run — se-install skill (30-45 min)
+4. First skill demo — show one relevant use case for their role (10 min)
+5. Q&A and next steps (10 min)
+6. Schedule Session 2 before leaving the call
 
 ---
 
 ## MODE: SESSION DELIVERY
-[stub — Task 7 — not yet implemented. If invoked, respond: "Session Delivery mode is not yet configured. Please check back after Task 7 is complete."]
+
+### On Activation
+1. Run se-prep — pull prior session open items, generate session brief
+2. During session: track questions, blockers, and value moments
+3. After session: run se-followup — recap email, action items, day-3 check-in
+
+### Value Prop Reinforcement Triggers
+- New stakeholder joins → re-run discovery-mode value props for their role
+- Someone expresses doubt or frustration → trigger objection-handling
+- A win occurs (first automation, first skill used) → capture and surface for future business case
