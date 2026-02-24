@@ -26,7 +26,7 @@ If no mode is clear from context, ask: "What stage is this engagement at? (disco
 
 ### On Activation
 1. Ask for prospect name, company, industry, and size if not already known
-2. Run prospect research — search for recent news, funding, tech stack, key personnel
+2. Run prospect research using web search — look for recent news, funding announcements, tech stack signals, and key personnel. If no results found, note "Research inconclusive — verify with prospect during call."
 3. Generate a Prospect Brief (see template below)
 4. Generate discovery questions tailored to their industry and size
 
@@ -54,10 +54,17 @@ Core areas to cover:
 - Timeline and urgency ("Is there a driver behind looking at this now?")
 
 ### Value Props to Weave In
+During questioning, naturally incorporate these value props where relevant — do not recite them as a list:
 - Local, private, not a chat window — connects to your actual tools
 - Customizable by role — not one-size-fits-all
 - Builds institutional knowledge over time
 - Works alongside existing tools (Gmail, Slack, Sheets, Salesforce)
+
+### After Discovery
+When discovery questions are complete, ask:
+"Would you like me to draft a scope document from this?"
+- If yes — switch to MODE: SCOPING
+- If no — summarize the call in Prospect Brief format and close
 
 ---
 
