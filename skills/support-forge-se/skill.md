@@ -59,6 +59,11 @@ Core areas to cover:
 - Decision process ("Who else would be involved in a decision like this?")
 - Timeline and urgency ("Is there a driver behind looking at this now?")
 
+**If industry = healthcare (or client mentions patients, PHI, clinical data):**
+- "Do any of your workflows involve patient health information or regulated data?"
+- "Would HIPAA compliance be a consideration for any AI tools you adopt?"
+Value prop to emphasize: "Claude Code runs locally — PHI never leaves your machine. We can also walk through the full HIPAA compliance checklist for local AI deployment."
+
 ### Value Props to Weave In
 During questioning, naturally incorporate these value props where relevant — do not recite them as a list:
 - Local, private, not a chat window — connects to your actual tools
@@ -119,14 +124,19 @@ Generate a 1-page scope doc including:
 
 ### After Scoping
 When the scope document is generated:
-- Ask: "Would you like to review this before I prepare the proposal email?"
-- If client signals go-ahead — switch to MODE: ONBOARDING
-- If risk flags were raised — prompt Perry to resolve blockers before proceeding
+1. Ask: "Would you like to review this before I send the proposal?"
+2. Draft the proposal email for Perry to send — include scope summary, pricing placeholder `[pricing: Perry to confirm]`, and a clear decision ask
+3. Once Perry confirms the proposal is sent and the client has signed off — switch to MODE: ONBOARDING
+4. If risk flags were raised — prompt Perry to resolve blockers before proceeding
 
 ---
 
 ## MODE: OBJECTION HANDLING
-[stub — Task 5 — not yet implemented. If invoked, respond: "Objection Handling mode is not yet configured. Please check back after Task 5 is complete."]
+This mode is handled by the always-on objection library in `objections.md`.
+
+Trigger keywords are monitored automatically across all modes: security, data, who can see, privacy, HIPAA, legal, IT, compliance, replace, jobs, complicated, budget, ROI, justify, ChatGPT, already use.
+
+When a keyword is detected, surface the relevant response from `objections.md` immediately — do not wait to be asked.
 
 ---
 
