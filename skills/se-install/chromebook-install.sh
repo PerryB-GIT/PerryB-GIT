@@ -12,7 +12,7 @@ echo "============================================"
 # RAM Check
 echo "[CHECK] Checking available RAM..."
 AVAILABLE_RAM=$(free -m | awk 'NR==2{print $7}')
-if [ "$AVAILABLE_RAM" -lt 1500 ]; then
+if [ "$AVAILABLE_RAM" -lt 2048 ]; then
   echo "[WARN] Low available RAM: ${AVAILABLE_RAM}MB"
   echo "       Performance may be limited. Notify your SE before continuing."
   read -p "Continue anyway? (y/n): " CONTINUE
@@ -33,12 +33,10 @@ fi
 echo "[OK] Git found."
 
 # nvm + Node.js
-echo "[INSTALL] Installing nvm and Node.js..."
-if ! command -v nvm &> /dev/null; then
-  curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash
-  export NVM_DIR="$HOME/.nvm"
-  [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
-fi
+echo "[INSTALL] Installing nvm and Node.js LTS..."
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash
+export NVM_DIR="$HOME/.nvm"
+source "$NVM_DIR/nvm.sh"
 nvm install --lts
 nvm use --lts
 echo "[OK] Node.js $(node --version) installed."
