@@ -11,12 +11,26 @@ echo "============================================"
 
 # VPN Check
 echo "[CHECK] Checking for active VPN..."
-if command -v ip &>/dev/null && ip route 2>/dev/null | grep -q "tun\|vpn\|wg0"; then
-  echo "[WARN] VPN detected. This may block npm and GitHub."
-  echo "       Please disconnect VPN and re-run this script."
-  exit 1
+VPN_DETECTED=0
+# Check Windows IP configuration for VPN adapter names
+if command -v ipconfig &>/dev/null; then
+  if ipconfig 2>/dev/null | grep -iq "PPP\|VPN\|TAP-Windows\|Cisco\|OpenVPN\|WireGuard\|Pulse\|GlobalProtect"; then
+    VPN_DETECTED=1
+  fi
 fi
-echo "[OK] No VPN detected."
+# Fallback: check ip route if available (Linux-style, may work in some Git Bash setups)
+if [ "$VPN_DETECTED" -eq 0 ] && command -v ip &>/dev/null; then
+  if ip route 2>/dev/null | grep -q "tun\|vpn\|wg0"; then
+    VPN_DETECTED=1
+  fi
+fi
+if [ "$VPN_DETECTED" -eq 1 ]; then
+  echo "[WARN] VPN detected. This may block npm, GitHub, and Anthropic API."
+  echo "       Please disconnect VPN and re-run this script."
+  read -p "Continue anyway? (y/n): " CONTINUE
+  [[ "$CONTINUE" != "y" ]] && exit 1
+fi
+echo "[OK] VPN check passed."
 
 # Node.js Check
 echo "[CHECK] Checking for Node.js..."
