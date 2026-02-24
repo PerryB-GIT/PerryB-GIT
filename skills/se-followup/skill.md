@@ -60,13 +60,37 @@ perry@support-forge.com
 ## Output 3: Next Session Scheduling
 
 If next session not yet scheduled:
-- Draft availability request
-- Suggest 3 time slots based on Google Calendar
-- Send via Gmail MCP
+1. Check Google Calendar for 3 available 60-minute slots in the next 7-10 business days
+2. Draft and send this email via Gmail MCP:
+
+Subject: Next session availability — [Client] AI Workshop
+
+```
+Hi [Participants],
+
+Great session today. Let's lock in our next one.
+
+Here are a few times that work on my end — does any of these work for you?
+
+• [Day, Date] at [Time] [Timezone]
+• [Day, Date] at [Time] [Timezone]
+• [Day, Date] at [Time] [Timezone]
+
+Just reply with your preference or suggest something else if none of these work.
+
+Perry Bailes
+Support Forge LLC
+978-219-9092
+perry@support-forge.com
+```
+
+If next session is already scheduled: confirm the date is captured and include it in the NEXT SESSION section of the Output 2 recap email.
 
 ## Output 4: Day-3 Check-In
 
-Schedule automated send for 3 days after session:
+Claude Code cannot schedule future sends natively. To send this check-in on day 3, create a Google Calendar reminder event titled "Send day-3 check-in to [Client]" set for 3 days from today, with this draft in the notes field. Perry reviews and sends manually.
+
+Draft:
 
 Subject: Quick check-in — [Client] Claude Code
 
