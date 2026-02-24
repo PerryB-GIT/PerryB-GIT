@@ -75,9 +75,10 @@ When discovery questions are complete, ask:
 2. Run technical environment assessment (see questionnaire below)
 3. Map integration requirements
 4. Identify risks and blockers
-5. Generate scope document and proposal outline
+5. Generate scope document (the proposal outline is included within it)
 
 ### Tech Environment Assessment
+Ask Perry (or review discovery notes) to complete the following before generating the scope doc — do not present this questionnaire directly to the prospect:
 ```
 TECH ENVIRONMENT QUESTIONNAIRE
 ===============================
@@ -107,8 +108,14 @@ Generate a 1-page scope doc including:
 - Proposed phases and session count
 - Integration targets by tier
 - Identified risks and mitigation
-- Pricing structure recommendation
+- Pricing structure recommendation — use `[pricing: Perry to confirm before sending]` as placeholder
 - Next steps and decision ask
+
+### After Scoping
+When the scope document is generated:
+- Ask: "Would you like to review this before I prepare the proposal email?"
+- If client signals go-ahead — switch to MODE: ONBOARDING
+- If risk flags were raised — prompt Perry to resolve blockers before proceeding
 
 ---
 
