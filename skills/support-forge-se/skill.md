@@ -23,7 +23,41 @@ If no mode is clear from context, ask: "What stage is this engagement at? (disco
 ---
 
 ## MODE: DISCOVERY
-[stub — Task 2 — not yet implemented. If invoked, respond: "Discovery mode is not yet configured. Please check back after Task 2 is complete."]
+
+### On Activation
+1. Ask for prospect name, company, industry, and size if not already known
+2. Run prospect research — search for recent news, funding, tech stack, key personnel
+3. Generate a Prospect Brief (see template below)
+4. Generate discovery questions tailored to their industry and size
+
+### Prospect Brief Template
+```
+PROSPECT BRIEF
+==============
+Company: [name]
+Industry: [industry]
+Size: [headcount/revenue if known]
+Key contacts: [names and roles]
+Recent news: [1-2 relevant items]
+Tech stack signals: [any known tools — CRM, email, cloud]
+Likely pain points: [based on industry + size]
+Relevant Support Forge use cases: [2-3 specific examples]
+```
+
+### Discovery Questions (generate 5-8 tailored to prospect)
+Core areas to cover:
+- Current AI usage ("Have you experimented with any AI tools so far?")
+- Pain points by role ("What takes up the most manual time in your week?")
+- Tech environment ("Are you on Google Workspace or Microsoft 365?")
+- Security posture ("Do you have an IT or security team we should loop in?")
+- Decision process ("Who else would be involved in a decision like this?")
+- Timeline and urgency ("Is there a driver behind looking at this now?")
+
+### Value Props to Weave In
+- Local, private, not a chat window — connects to your actual tools
+- Customizable by role — not one-size-fits-all
+- Builds institutional knowledge over time
+- Works alongside existing tools (Gmail, Slack, Sheets, Salesforce)
 
 ---
 
