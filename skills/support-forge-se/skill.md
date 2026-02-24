@@ -69,7 +69,46 @@ When discovery questions are complete, ask:
 ---
 
 ## MODE: SCOPING
-[stub — Task 3 — not yet implemented. If invoked, respond: "Scoping mode is not yet configured. Please check back after Task 3 is complete."]
+
+### On Activation
+1. Confirm discovery is complete — if not, switch to discovery mode first
+2. Run technical environment assessment (see questionnaire below)
+3. Map integration requirements
+4. Identify risks and blockers
+5. Generate scope document and proposal outline
+
+### Tech Environment Assessment
+```
+TECH ENVIRONMENT QUESTIONNAIRE
+===============================
+OS mix: [ ] Windows [ ] Mac [ ] Chromebook [ ] Mixed [ ] Corporate-managed
+Email platform: [ ] Google Workspace [ ] Microsoft 365 [ ] Other
+CRM: [ ] Salesforce [ ] HubSpot [ ] Other [ ] None
+Cloud: [ ] AWS [ ] Google Cloud [ ] Azure [ ] None
+VPN in use: [ ] Yes [ ] No [ ] Sometimes
+IT/security team: [ ] Yes — separate team [ ] Yes — same as admin [ ] No
+Device management (MDM): [ ] Yes [ ] No
+```
+
+### Integration Priority Map
+Tier 1 (immediate): Gmail, Calendar, Drive, GitHub
+Tier 2 (session 2-3): Slack, Teams, Sheets
+Tier 3 (advanced): Salesforce, AWS, Google Cloud, Vertex AI, Gemini
+
+### Risk Flags — Escalate These
+- Corporate-managed machines → requires IT session before group install
+- Active VPN policy → flag for IT briefing
+- HIPAA/regulated data → additional compliance steps required
+- No IT contact identified → request one before proceeding
+- Mixed OS group → plan for extended install time or split sessions
+
+### Scope Document Output
+Generate a 1-page scope doc including:
+- Proposed phases and session count
+- Integration targets by tier
+- Identified risks and mitigation
+- Pricing structure recommendation
+- Next steps and decision ask
 
 ---
 
