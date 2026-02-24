@@ -11,7 +11,7 @@ echo "============================================"
 
 # VPN Check
 echo "[CHECK] Checking for active VPN..."
-if ip route | grep -q "tun\|vpn\|wg0"; then
+if command -v ip &>/dev/null && ip route 2>/dev/null | grep -q "tun\|vpn\|wg0"; then
   echo "[WARN] VPN detected. This may block npm and GitHub."
   echo "       Please disconnect VPN and re-run this script."
   exit 1
@@ -21,9 +21,7 @@ echo "[OK] No VPN detected."
 # Node.js Check
 echo "[CHECK] Checking for Node.js..."
 if ! command -v node &> /dev/null; then
-  echo "[INSTALL] Node.js not found. Downloading LTS installer..."
-  curl -o /tmp/node-installer.msi https://nodejs.org/dist/lts/node-v20-x64.msi
-  echo "[ACTION REQUIRED] Run the downloaded installer at /tmp/node-installer.msi"
+  echo "[ACTION REQUIRED] Download and install Node.js LTS from: https://nodejs.org/en/download/"
   echo "                  Then re-run this script."
   exit 1
 fi
@@ -58,7 +56,8 @@ echo "[OK] Repo cloned to ~/claude-toolkit."
 
 # Install Skills
 echo "[SETUP] Installing skills..."
-cp -r ~/claude-toolkit/skills/* ~/.claude/skills/ 2>/dev/null || mkdir -p ~/.claude/skills && cp -r ~/claude-toolkit/skills/* ~/.claude/skills/
+mkdir -p ~/.claude/skills
+cp -r ~/claude-toolkit/skills/* ~/.claude/skills/
 echo "[OK] Skills installed."
 
 echo ""
