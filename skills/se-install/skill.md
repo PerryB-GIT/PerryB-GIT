@@ -10,6 +10,9 @@ description: Claude Code installation orchestrator for Support Forge client sess
 1. Ask: "What OS is this machine?" (Windows / Mac / Chromebook / Corporate-managed)
 2. Ask: "Is this a group session or 1:1?"
 3. Ask: "Is this machine company-issued?"
+
+**If question 3 is "Yes" — stop immediately and route to Corporate Machine Protocol, regardless of OS or session type.**
+
 4. Route to correct installer based on answers
 
 ## Routing Logic
@@ -31,7 +34,7 @@ Do NOT proceed with install. Instead:
 
 ## Group Mode
 
-- Paste installer URL or command into the meeting chat
+- Paste the raw GitHub URL for the platform-appropriate installer script (`windows-install.sh`, `mac-install.sh`, or `chromebook-install.sh`) into the meeting chat
 - Have all participants run simultaneously
 - Monitor for error reports in chat
 - Common errors and fixes:
