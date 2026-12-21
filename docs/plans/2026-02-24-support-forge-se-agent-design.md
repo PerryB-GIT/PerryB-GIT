@@ -7,7 +7,7 @@
 
 ## Overview
 
-Build a unified Sales Engineer (SE) agent (`support-forge-se`) and revamp the AI toolkit to support consistent, scalable pre-sales and post-sales delivery. The system must be operable by a future SE hire with zero handholding from Perry, and eventually self-serviceable by clients like Eyam Health.
+Build a unified Sales Engineer (SE) agent (`support-forge-se`) and revamp the AI toolkit to support consistent, scalable pre-sales and post-sales delivery. The system must be operable by a future SE hire with zero handholding from Perry, and eventually self-serviceable by clients.
 
 **North star:** Close deals faster. Deliver sessions consistently.
 
@@ -53,14 +53,14 @@ Monitors all conversation context for trigger keywords and surfaces relevant res
 **Category 2: Governance & IT**
 - Pre-written IT briefing doc template
 - Security risk assessment outline
-- Recommended approval workflow (Ryan/Samad model — loop in security team early, get Ryan's sign-off)
+- Recommended approval workflow (security-first model — loop in the security team early, get the security lead's sign-off)
 - Legal data processing summary — no vendor data sharing, configurable retention, IP ownership
 
 **Category 3: Change Resistance**
 - Job displacement reframe — augmentation talking points, role-specific value props
-  - Clinical/BD (Pam): governance research, AstraZeneca email synthesis, regulatory tracking
-  - Finance (Hannah): financial modeling, forecast automation
-  - IT/Admin (Samad): Google Admin automation, API management, MDM workflows
+  - Clinical/BD: governance research, partner email synthesis, regulatory tracking
+  - Finance: financial modeling, forecast automation
+  - IT/Admin: Google Admin automation, API management, MDM workflows
 - Complexity trigger — switches to simplified onboarding path, offers 1:1 vs. group session
 - ChatGPT differentiation — local, customizable, connected to real tools, not a chat window
 
@@ -187,7 +187,7 @@ A lightweight PM agent (`sc:pm`) coordinates the worktree instances:
 
 ### Layer 1: Agent QA
 - Each mode gets a test script covering happy path and edge cases
-- Objection handling stress-tested with real Eyam scenarios (Pam data privacy, Samad security, VPN, corporate machine)
+- Objection handling stress-tested with real client scenarios (data privacy, security, VPN, corporate machine)
 - Value prop triggers tested across all five modes
 
 ### Layer 2: Toolkit QA
