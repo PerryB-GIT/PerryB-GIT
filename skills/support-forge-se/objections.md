@@ -80,10 +80,10 @@ SECURITY RISK ASSESSMENT OUTLINE
 ```
 Offer to walk their security team through this outline on a call.
 
-**Recommended Approval Sequence (tested at Eyam Health):**
-1. Share IT briefing doc with Samad (IT/Admin) first — he can validate technical claims
-2. Samad escalates to Ryan (security lead) with his recommendation
-3. Request 30-minute call with Ryan + Samad before group install session
+**Recommended Approval Sequence (tested with a client):**
+1. Share IT briefing doc with the IT admin first — they can validate technical claims
+2. The IT admin escalates to the security lead with a recommendation
+3. Request 30-minute call with the security lead and the IT admin before group install session
 4. Outcome: security sign-off in writing before any group deployment
 
 **"We need legal to review this"**
@@ -105,9 +105,9 @@ Offer to walk their security team through this outline on a call.
 - Project Management: status synthesis, deadline tracking, stakeholder briefings, meeting prep
 
 Role-specific examples to use when relevant:
-- **Pam (Clinical/BD):** "Claude handles governance research, drafts AstraZeneca emails, tracks regulatory changes — so you focus on relationships and judgment calls."
-- **Hannah (Finance):** "Claude builds financial models and automates forecast reports — you validate and apply your expertise."
-- **Samad (IT/Admin):** "Claude automates Google Admin tasks, manages API workflows, handles MDM scripts — you focus on architecture and decisions."
+- **Clinical/BD:** "Claude handles governance research, drafts partner emails, tracks regulatory changes — so you focus on relationships and judgment calls."
+- **Finance:** "Claude builds financial models and automates forecast reports — you validate and apply your expertise."
+- **IT/Admin:** "Claude automates Google Admin tasks, manages API workflows, handles MDM scripts — you focus on architecture and decisions."
 
 **"This is too complicated"**
 > That is completely fair feedback and it tells me we need to adjust the approach. Let's slow down. The goal is for this to feel like a helpful colleague, not a complex tool. We will take it one step at a time and only add complexity when you are ready for it.

@@ -698,13 +698,13 @@ Please contact [Perry Bailes, perry@support-forge.com] with any questions.
 ## Category 3: Change Resistance
 
 **"Will this replace our jobs?"**
-> The pattern we see consistently is that it eliminates the parts of the job people like least — the manual, repetitive, time-consuming work — and gives people back time for the parts that require human judgment, relationships, and creativity. Ryan is using it to surface insights from email so he can focus on strategy. Hannah is using it to run financial models faster so she can spend more time on analysis. It amplifies what you're already good at.
+> The pattern we see consistently is that it eliminates the parts of the job people like least — the manual, repetitive, time-consuming work — and gives people back time for the parts that require human judgment, relationships, and creativity. A project lead uses it to surface insights from email and focus on strategy. A finance lead uses it to run financial models faster and spend more time on analysis. It amplifies what you're already good at.
 
 **Role-specific value props:**
-- Clinical/BD (Pam-type): governance research, partner email synthesis, regulatory tracking, literature review
-- Finance (Hannah-type): financial modeling, forecast automation, scenario analysis, variance reporting
-- IT/Admin (Samad-type): Google Admin automation, API management, MDM workflows, incident documentation
-- Project Management (Ryan-type): status synthesis, deadline tracking, stakeholder briefings, meeting prep
+- Clinical/BD: governance research, partner email synthesis, regulatory tracking, literature review
+- Finance: financial modeling, forecast automation, scenario analysis, variance reporting
+- IT/Admin: Google Admin automation, API management, MDM workflows, incident documentation
+- Project Management: status synthesis, deadline tracking, stakeholder briefings, meeting prep
 
 **"This is too complicated"**
 > That is completely fair feedback and it tells me we need to adjust the approach. Let's slow down. [Switch to 1:1 mode]. The goal is for this to feel like a helpful colleague, not a complex tool. We will take it one step at a time and only add complexity when you are ready for it.
